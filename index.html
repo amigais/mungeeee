@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Natasha 💗</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            width: 100%;
+            min-height: 100%;
+        }
+
+        body {
+            min-height: 100vh;
+            overflow: hidden;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            position: relative;
+
+            font-family:
+                "Georgia",
+                "Times New Roman",
+                serif;
+
+            background:
+                radial-gradient(
+                    circle at 50% 45%,
+                    #3b2434 0%,
+                    #241827 35%,
+                    #120d18 70%,
+                    #07060b 100%
+                );
+
+            color: #fff;
+        }
+
+        /* =========================================
+           BACKGROUND
+        ========================================= */
+
+        .background-glow {
+            position: absolute;
+
+            width: 650px;
+            height: 650px;
+
+            left: 50%;
+            top: 45%;
+
+            transform: translate(-50%, -50%);
+
+            border-radius: 50%;
+
+            background:
+                radial-gradient(
+                    circle,
+                    rgba(255, 170, 205, 0.18) 0%,
+                    rgba(255, 130, 180, 0.08) 35%,
+                    transparent 70%
+                );
+
+            filter: blur(35px);
+
+            animation:
+                glow 5s ease-in-out infinite alternate;
+
+            pointer-events: none;
+        }
+
+        @keyframes glow {
+            from {
+                transform:
+                    translate(-50%, -50%)
+                    scale(0.9);
+
+                opacity: 0.65;
+            }
+
+            to {
+                transform:
+                    translate(-50%, -50%)
+                    scale(1.1);
+
+                opacity: 1;
+            }
+        }
+
+        /* =========================================
+           FLOATING HEARTS
+        ========================================= */
+
+        .heart {
+            position: absolute;
+
+            color: rgba(255, 174, 205, 0.55);
+
+            font-size: 18px;
+
+            animation:
+                floatHeart 7s ease-in-out infinite;
+
+            pointer-events: none;
+        }
+
+        .heart::before {
+            content: "♡";
+        }
+
+        .heart-1 {
+            left: 12%;
+            bottom: 15%;
+            animation-delay: 0s;
+        }
+
+        .heart-2 {
+            left: 23%;
+            top: 18%;
+            font-size: 14px;
+            animation-delay: 2s;
+        }
+
+        .heart-3 {
+            right: 17%;
+            top: 23%;
+            font-size: 24px;
+            animation-delay: 1s;
+        }
+
+        .heart-4 {
+            right: 10%;
+            bottom: 18%;
+            font-size: 15px;
+            animation-delay: 3s;
+        }
+
+        .heart-5 {
+            left: 35%;
+            bottom: 10%;
+            font-size: 12px;
+            animation-delay: 4s;
+        }
+
+        @keyframes floatHeart {
+            0% {
+                opacity: 0;
+                transform:
+                    translateY(30px)
+                    scale(0.7)
+                    rotate(-10deg);
+            }
+
+            30% {
+                opacity: 0.8;
+            }
+
+            50% {
+                transform:
+                    translateY(-30px)
+                    scale(1)
+                    rotate(8deg);
+            }
+
+            100% {
+                opacity: 0;
+                transform:
+                    translateY(-100px)
+                    scale(0.7)
+                    rotate(-5deg);
+            }
+        }
+
+        /* =========================================
+           SPARKLES
+        ========================================= */
+
+        .sparkle {
+            position: absolute;
+
+            width: 5px;
+            height: 5px;
+
+            border-radius: 50%;
+
+            background: #fff;
+
+            box-shadow:
+                0 0 10px #fff,
+                0 0 22px rgba(255, 190, 220, 0.9);
+
+            animation:
+                sparkle 3s ease-in-out infinite;
+        }
+
+        .sparkle::before,
+        .sparkle::after {
+            content: "";
+
+            position: absolute;
+
+            left: 50%;
+            top: 50%;
+
+            transform: translate(-50%, -50%);
+
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .sparkle::before {
+            width: 2px;
+            height: 20px;
+        }
+
+        .sparkle::after {
+            width: 20px;
+            height: 2px;
+        }
+
+        .s1 {
+            left: 17%;
+            top: 27%;
+            animation-delay: 0s;
+        }
+
+        .s2 {
+            right: 19%;
+            top: 25%;
+            animation-delay: 1.2s;
+        }
+
+        .s3 {
+            left: 23%;
+            bottom: 28%;
+            animation-delay: 2s;
+        }
+
+        .s4 {
+            right: 22%;
+            bottom: 25%;
+            animation-delay: 0.8s;
+        }
+
+        @keyframes sparkle {
+            0%, 100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+
+        /* =========================================
+           MAIN CONTENT
+        ========================================= */
+
+        .content {
+            position: relative;
+
+            z-index: 10;
+
+            width: min(90%, 700px);
+
+            text-align: center;
+
+            padding: 50px 35px;
+
+            animation:
+                appear 1.8s ease forwards;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform:
+                    translateY(25px)
+                    scale(0.97);
+            }
+
+            to {
+                opacity: 1;
+                transform:
+                    translateY(0)
+                    scale(1);
+            }
+        }
+
+        /* =========================================
+           SMALL TOP TEXT
+        ========================================= */
+
+        .small-text {
+            margin-bottom: 20px;
+
+            font-family:
+                Arial,
+                sans-serif;
+
+            font-size: 12px;
+
+            letter-spacing: 5px;
+
+            text-transform: uppercase;
+
+            color: #e9a7bf;
+
+            opacity: 0;
+
+            animation:
+                fadeUp 1.2s ease forwards;
+
+            animation-delay: 0.5s;
+        }
+
+        /* =========================================
+           NAME
+        ========================================= */
+
+        .name {
+            font-size: clamp(64px, 13vw, 110px);
+
+            font-weight: 400;
+
+            line-height: 0.95;
+
+            letter-spacing: 3px;
+
+            color: #fff4f8;
+
+            text-shadow:
+                0 0 18px rgba(255, 184, 213, 0.25),
+                0 10px 35px rgba(0, 0, 0, 0.45);
+
+            opacity: 0;
+
+            animation:
+                nameReveal 1.6s
+                cubic-bezier(.17,.84,.44,1)
+                forwards;
+
+            animation-delay: 0.9s;
+        }
+
+        @keyframes nameReveal {
+            from {
+                opacity: 0;
+                letter-spacing: 18px;
+                transform: scale(0.9);
+            }
+
+            to {
+                opacity: 1;
+                letter-spacing: 3px;
+                transform: scale(1);
+            }
+        }
+
+        /* =========================================
+           DIVIDER
+        ========================================= */
+
+        .divider {
+            width: 0;
+            height: 1px;
+
+            margin: 30px auto;
+
+            background:
+                linear-gradient(
+                    to right,
+                    transparent,
+                    #e8a2bb,
+                    transparent
+                );
+
+            animation:
+                dividerReveal 1.3s ease forwards;
+
+            animation-delay: 1.8s;
+        }
+
+        @keyframes dividerReveal {
+            to {
+                width: min(360px, 70%);
+            }
+        }
+
+        /* =========================================
+           MESSAGE
+        ========================================= */
+
+        .message {
+            font-size: clamp(24px, 5vw, 38px);
+
+            font-weight: 400;
+
+            font-style: italic;
+
+            line-height: 1.35;
+
+            color: #f8dbe5;
+
+            text-shadow:
+                0 3px 15px rgba(0, 0, 0, 0.4);
+
+            opacity: 0;
+
+            animation:
+                fadeUp 1.3s ease forwards;
+
+            animation-delay: 2.1s;
+        }
+
+        .message span {
+            color: #ffb7d0;
+        }
+
+        /* =========================================
+           SUBTEXT
+        ========================================= */
+
+        .subtext {
+            margin-top: 20px;
+
+            font-family:
+                Arial,
+                sans-serif;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            color: rgba(255, 231, 240, 0.65);
+
+            letter-spacing: 1px;
+
+            opacity: 0;
+
+            animation:
+                fadeUp 1.3s ease forwards;
+
+            animation-delay: 2.5s;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* =========================================
+           BUTTON
+        ========================================= */
+
+        .button-wrapper {
+            margin-top: 40px;
+
+            opacity: 0;
+
+            animation:
+                fadeUp 1.3s ease forwards;
+
+            animation-delay: 3s;
+        }
+
+        .open-button {
+            position: relative;
+
+            display: inline-flex;
+
+            align-items: center;
+            justify-content: center;
+
+            gap: 12px;
+
+            min-width: 220px;
+
+            padding: 16px 30px;
+
+            border: 1px solid rgba(255, 194, 216, 0.55);
+
+            border-radius: 999px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(255, 183, 210, 0.2),
+                    rgba(184, 84, 124, 0.2)
+                );
+
+            color: #fff4f8;
+
+            font-family:
+                Arial,
+                sans-serif;
+
+            font-size: 14px;
+
+            font-weight: 500;
+
+            letter-spacing: 2px;
+
+            text-decoration: none;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 10px 35px rgba(0, 0, 0, 0.3),
+                inset 0 0 20px rgba(255, 210, 225, 0.05);
+
+            backdrop-filter: blur(10px);
+
+            transition:
+                transform 0.35s ease,
+                box-shadow 0.35s ease,
+                background 0.35s ease;
+        }
+
+        .open-button::before {
+            content: "";
+
+            position: absolute;
+
+            inset: -4px;
+
+            border-radius: inherit;
+
+            border: 1px solid rgba(255, 183, 210, 0.15);
+
+            animation:
+                buttonPulse 2.5s ease-in-out infinite;
+        }
+
+        .open-button:hover {
+            transform:
+                translateY(-4px)
+                scale(1.03);
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(255, 183, 210, 0.32),
+                    rgba(184, 84, 124, 0.35)
+                );
+
+            box-shadow:
+                0 15px 45px rgba(0, 0, 0, 0.4),
+                0 0 30px rgba(255, 167, 201, 0.18);
+        }
+
+        .open-button:active {
+            transform:
+                translateY(-1px)
+                scale(0.98);
+        }
+
+        .heart-icon {
+            font-size: 18px;
+
+            color: #ffabc7;
+
+            transition:
+                transform 0.35s ease;
+        }
+
+        .open-button:hover .heart-icon {
+            transform:
+                scale(1.25)
+                rotate(-8deg);
+        }
+
+        @keyframes buttonPulse {
+            0%, 100% {
+                opacity: 0.3;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1.04);
+            }
+        }
+
+        /* =========================================
+           BOTTOM NOTE
+        ========================================= */
+
+        .bottom-note {
+            position: fixed;
+
+            left: 50%;
+            bottom: 22px;
+
+            transform: translateX(-50%);
+
+            font-family:
+                Arial,
+                sans-serif;
+
+            font-size: 10px;
+
+            letter-spacing: 3px;
+
+            color: rgba(255, 220, 232, 0.38);
+
+            text-transform: uppercase;
+
+            white-space: nowrap;
+
+            opacity: 0;
+
+            animation:
+                fadeUp 1.2s ease forwards;
+
+            animation-delay: 3.6s;
+        }
+
+        /* =========================================
+           PAGE TRANSITION
+        ========================================= */
+
+        .page-transition {
+            position: fixed;
+
+            inset: 0;
+
+            z-index: 100;
+
+            background: #08070c;
+
+            opacity: 0;
+
+            pointer-events: none;
+
+            transition: opacity 0.8s ease;
+        }
+
+        body.leaving .page-transition {
+            opacity: 1;
+        }
+
+        /* =========================================
+           MOBILE
+        ========================================= */
+
+        @media (max-width: 600px) {
+
+            .content {
+                padding: 35px 20px;
+            }
+
+            .small-text {
+                font-size: 9px;
+                letter-spacing: 3px;
+            }
+
+            .name {
+                font-size: clamp(58px, 18vw, 88px);
+            }
+
+            .message {
+                font-size: 25px;
+            }
+
+            .subtext {
+                font-size: 12px;
+                padding: 0 15px;
+            }
+
+            .open-button {
+                min-width: 205px;
+                padding: 15px 25px;
+                font-size: 12px;
+            }
+
+            .bottom-note {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .heart-1 {
+                left: 7%;
+            }
+
+            .heart-4 {
+                right: 6%;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-glow"></div>
+
+    <!-- Floating hearts -->
+    <div class="heart heart-1"></div>
+    <div class="heart heart-2"></div>
+    <div class="heart heart-3"></div>
+    <div class="heart heart-4"></div>
+    <div class="heart heart-5"></div>
+
+    <!-- Sparkles -->
+    <div class="sparkle s1"></div>
+    <div class="sparkle s2"></div>
+    <div class="sparkle s3"></div>
+    <div class="sparkle s4"></div>
+
+    <!-- Main content -->
+    <main class="content">
+
+        <div class="small-text">
+            Something for My Gemoy
+        </div>
+
+        <h1 class="name">
+            Natasha
+        </h1>
+
+        <div class="divider"></div>
+
+        <h2 class="message">
+            I Have Something<br>
+            <span>Special For You</span>
+        </h2>
+
+        <p class="subtext">
+            There is something beautiful waiting for you.<br>
+            Take a moment, then open it when you're ready. ♡
+        </p>
+
+        <div class="button-wrapper">
+
+            <a
+                href="lily.html"
+                class="open-button"
+                id="openButton"
+            >
+                <span class="heart-icon">♡</span>
+                <span>Open My Surprise</span>
+                <span>→</span>
+            </a>
+
+        </div>
+
+    </main>
+
+    <div class="bottom-note">
+        Made with love ♡
+    </div>
+
+    <!-- Transition overlay -->
+    <div class="page-transition"></div>
+
+    <script>
+
+        /*
+         * =========================================
+         * OPEN LILIES PAGE
+         * =========================================
+         *
+         * Make sure these two files are in the
+         * SAME folder:
+         *
+         * index.html
+         * lily.html
+         *
+         */
+
+        const openButton =
+            document.getElementById("openButton");
+
+        openButton.addEventListener("click", function (event) {
+
+            event.preventDefault();
+
+            document.body.classList.add("leaving");
+
+            setTimeout(function () {
+
+                window.location.href = "lily.html";
+
+            }, 700);
+
+        });
+
+    </script>
+
+</body>
+</html>
