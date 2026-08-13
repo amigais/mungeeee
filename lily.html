@@ -1760,6 +1760,36 @@
                     translateX(-50%) scale(1);
             }
         }
+
+        .vid-button {
+            position: relative;
+            display: block;
+            margin: 20px auto;
+
+            padding: 15px 35px;
+
+            background: #ff69b4;
+            color: white;
+
+            border: none;
+            border-radius: 30px;
+
+            font-size: 18px;
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s ease;
+        }
+
+        .vid-button:hover {
+            transform: scale(1.08);
+            background: #ff4fa3;
+        }
+
+        .vid-button:active {
+            transform: scale(0.95);
+        }
     </style>
 </head>
 
@@ -2070,7 +2100,7 @@
                     <br><br>
 
                     I'll wait for you, no matter how long it takes. Because after everything, I still choose you. I
-                    still love you. And if you're willing, I want to write a new chapter with you—not by repeating our
+                    still love you. And if you're willing, I want to write a new chapter with you not by repeating our
                     old story, but by becoming better people and creating a better one together. ❤️
 
                 </p>
@@ -2082,6 +2112,12 @@
                     Syahmi, your bubs ❤️
 
                 </div>
+
+                <button class="vid-button" id="vidButton">
+
+                    NEXT PAGE
+
+                </button>
 
             </div>
 
@@ -2373,6 +2409,10 @@
                 passive: false
             }
         );
+
+        document.getElementById("vidButton").addEventListener("click", function () {
+            window.location.href = "video.html";
+        });
 
     </script>
 
